@@ -1,1 +1,3 @@
-export default { base: "/roiot-level1-video-lab/" };
+export default {
+  base: '/roiot01/',
+};
